@@ -2,7 +2,9 @@
 
 ## Flowchart
 
-![r1 flowchart](R_processing_flowchart.svg)
+![r1 flowchart](img/R_processing_flowchart.png)
+
+
 
 ## Overview
 
@@ -52,4 +54,4 @@ else:
 ```
 
 ### schematic
-![gain decision](img\CHL_gain_decision_tree.svg)
+![gain decision](img/CHL_gain_decision_tree.png)
