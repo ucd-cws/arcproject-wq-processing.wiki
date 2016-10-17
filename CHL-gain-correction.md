@@ -2,7 +2,7 @@
 
 ## Flowchart
 
-![r1 flowchart](img\R_processing_flowchart.svg)
+![r1 flowchart](R_processing_flowchart.svg)
 
 ## Overview
 
@@ -31,7 +31,7 @@ TODO: look at `4_Arc_FinalCHL_heatmap_prep.R` to figure out the details about th
 ```
 
 
-if the measured chlorphyll value is less than 5:
+if the measured chlorophyll value is less than 5:
 
   if gain100 r-squared values is less than 0.8:
     return the uncorrected CHL values
@@ -39,13 +39,13 @@ if the measured chlorphyll value is less than 5:
     return the gain100 corrected values
 
 else:
-  if measured chlophyll value is less than 45:
-    if the gain1 rsquared value is less than 0.8:
+  if measured chlorophyll value is less than 45:
+    if the gain1 r-squared value is less than 0.8:
       return the uncorrected CHL values
     else:
       return gain10 corrected values
   else:
-    if gain10 rsquared values is less than 0.8:
+    if gain10 r-squared values is less than 0.8:
       return the uncorrected CHL values
     else:
       return gain1 corrected values
