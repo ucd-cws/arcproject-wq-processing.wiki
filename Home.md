@@ -5,3 +5,4 @@ Working documentation about the ArcProject's water quality processing project cl
 * [Lab Water Quality Results](ArcProject_lab_values)
 * [Interfaces](interfaces)
 * [Notes on Project Approach](notes)
+* [Setting up Virtual Env](Conda-Env)
