@@ -35,7 +35,7 @@ You should now have everything you need installed. In order to run code, you can
 
 ### From ArCGIS Pro
 
-All you need to do in order to run the code in ArcGIS Pro is make sure that the Conda Environment stays activated and then add the toolbox in ArcGIS Pro. If you open a project in ArcGIS Pro and bring up the Geoprocessing pane on the side, you 
+All you need to do in order to run the code in ArcGIS Pro is make sure that the Conda Environment stays activated and then add the toolbox in ArcGIS Pro. If you open a project in ArcGIS Pro and go to the `Insert` tab, you can select the `Toolbox` dropdown and choose `Add Toolbox`. From there, navigate to the folder that has the arcproject code in it and choose `wq-processing-toolbox.pyt` (single click), then click `Open`. Afterward, the tools will be available from the `Geoprocessing` pane if you go to the `Toolboxes` view.  
 
 ### From the Command Line
 On the command line, you'll need to invoke the conda environment's interpreter to get access to the appropriate code. I recommend creating a batch file named `python.bat` in the main arcproject directory that has the full path to the appropriate copy of Python (`"C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcproject-wq\python"`) as the only line inside of it. Then, from the directory in a command prompt, you can type "python" and have it give you the correct interpreter.
