@@ -6,4 +6,5 @@ Working documentation about the ArcProject's water quality processing project cl
 * [Water Quality Data](water_quality)
 * [Interfaces](interfaces)
 * [Notes on Project Approach](notes)
-* [Setting up Virtual Env](Conda-Env)
+* [Setting the code up in ArcMap (ArcGIS 10.4 and above) Virtual Env](Conda-Env)
+* [Setting the code up in ArcGIS Pro 1.3 and above](ArcGIS-Pro)
