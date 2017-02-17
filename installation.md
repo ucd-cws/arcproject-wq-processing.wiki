@@ -5,7 +5,7 @@
 1. Download the "wheel" file for the arcproject code. It will be named something like `arcproject-wq*.whl` where * indicates
  version information and other information you can ignore.
 2. Open a command prompt as an administrator and navigate to the folder with the wheel file in it
-3. Type `C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\python -m pip install .\WHEEL_FILE.whl` - replace
+3. Type `C:\Program Files\ArcGIS\Pro\bin\Python\scripts\propy.bat -m pip install .\WHEEL_FILE.whl` - replace
 `WHEEL_FILE.whl` with the name of the wheel file from the first step (for example `arcproject_wq-0.9-py2.py3-none-any.whl`)
 4. The code is now installed. To use the tools, you'll need to [add the toolbox](https://pro.arcgis.com/en/pro-app/help/projects/connect-to-a-toolbox.htm)
  (`wq-processing-toolbox.pyt`) to ArcGIS Pro.
