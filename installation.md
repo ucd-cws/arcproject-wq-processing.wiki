@@ -2,6 +2,11 @@
 The instructions below include steps to install in ArcMap or ArcGIS Pro - you only need to follow one of the two sets of steps
 based on which piece of software you have installed and plan to use.
 
+* [Basic Setup - ArcMap](#basic-setup---arcmap)
+* [Basic Setup - ArcGIS Pro](#basic-setup---arcgis-pro)
+* [Upgrading to a newer version](#upgrading-to-a-newer-version)
+* [Advanced Setup](#advanced-setup)
+
 ## Basic Setup - ArcMap
 
 *Note*: You must be running ArcGIS 10.4 or above to use this software!
