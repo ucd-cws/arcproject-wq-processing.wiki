@@ -23,3 +23,7 @@ You can also add new transect to the database by using the `ArcProject WQ toolbo
 The reference line is shapefile that contains each of the transects as routes. Routes are simply linear features with measures and allow us to figure out the "river mile" for each of the water quality points. By convention, the route starts at the downstream end of the slough. The route roughly follows along the centerline of the slough. 
 
 To add a new reference route, edit the reference line located at `arcproject-wq-processing\geo\ArcLinearReferenceRoute_Lines.shp` in the folder where the arcproject code was installed. This file can be updated by either appending an existing route or manually digitizing a new feature. Make sure to fill out the attribute table with the `SITECODE` that corresponds to the new transect.
+
+**5. How do I change water quality points that are assigned to the wrong transect?**
+
+To change the points, generate a map layer with the problem water quality points. Then, select the problem points and use the `Modify\ Modify SiteID for Selected Records` to transfer the selected points to a different transect.
