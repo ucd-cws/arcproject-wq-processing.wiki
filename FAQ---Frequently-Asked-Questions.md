@@ -1,5 +1,3 @@
-# ArcProject Water Quality Tools FAQ
-
 ### Can we share the layers as a shape file?
 Yes, the easiest way is probably to not do a full map generation, but to use the Map Layer - Full Month or Map Layer - Single Day tools, which will output a layer into your map to review, then to use the built-in ArcGIS Export tools (from right click on the layer, then Data, then Export) to create the shapefile version.
 
