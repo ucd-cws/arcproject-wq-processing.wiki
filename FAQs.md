@@ -30,7 +30,7 @@ To change the points, generate a map layer with the problem water quality points
 
 Yes, the easiest way is probably to not do a full map generation, but to use the Map Layer - Full Month or Map Layer - Single Day tools, which will output a layer into your map to review, then to use the built-in ArcGIS Export tools (from right click on the layer, then Data, then Export) to create the shapefile version.
 
-** Do any of the drop down mapping functions produce different data, or just different symbology?**
+**Do any of the drop down mapping functions produce different data, or just different symbology?**
 
 Just different symbology. We partially did it this way because of ease of coding, and partially for the extra benefit of having them each serve as a form of data export.
 
