@@ -15,14 +15,14 @@ based on which piece of software you have installed and plan to use.
 	before starting the installation process.
 2. Download the installation package with the arcproject code, and extract the zip file to a folder on your computer.
 	Remember where you extracted these files
-4. In Windows, navigate to `C:\Python27`. In that folder, you may have many other folders, some of which will start with
+3. In Windows, navigate to `C:\Python27`. In that folder, you may have many other folders, some of which will start with
 	`ArcGIS` and be written like `ArcGIS10.3` - note the highest version number folder (for example, if you have folders
 	named `ArcGIS10.3` and `ArcGIS10.4` you want to note `ArcGIS10.4`) - we'll use it in a moment.
-5. Open a command prompt and navigate to the folder where you extracted the zip file (typing `cd {foldername}` navigates folders,
+4. Open a command prompt and navigate to the folder where you extracted the zip file (typing `cd {foldername}` navigates folders,
 	so, for example, `cd C:\Python27` will change your command prompt to the folder C:\Python27)
-7. Type `C:\Python27\ArcGIS10.4\python .\user_setup.py` - replace `ArcGIS10.4` with the folder name noted previously and
+5. Type `C:\Python27\ArcGIS10.4\python .\user_setup.py` - replace `ArcGIS10.4` with the folder name noted previously and
  	Hit Enter to execute the command.
-8. The code is now installed. To use the tools, you'll need to [add the toolbox](http://desktop.arcgis.com/en/arcmap/10.3/analyze/managing-tools-and-toolboxes/using-the-arctoolbox-window.htm)
+6. The code is now installed. To use the tools, you'll need to [add the toolbox](http://desktop.arcgis.com/en/arcmap/10.3/analyze/managing-tools-and-toolboxes/using-the-arctoolbox-window.htm)
  	named `wq-processing-toolbox.pyt` and located in the folder you extracted the zip file to ArcMap.
  	You can safely move the whole extracted folder to somewhere more permanent where you can access the toolbox in the future.
 
