@@ -2,10 +2,14 @@
 The instructions below include steps to install in ArcMap or ArcGIS Pro - you only need to follow one of the two sets of steps
 based on which piece of software you have installed and plan to use.
 
+* [Setup Video](#setup-video)
 * [Basic Setup - ArcMap](#basic-setup---arcmap)
 * [Basic Setup - ArcGIS Pro](#basic-setup---arcgis-pro)
 * [Upgrading to a newer version](#upgrading-to-a-newer-version)
 * [Advanced Setup](#advanced-setup)
+
+## Setup Video
+If you prefer to watch a video on setup and usage, you can find that video at [https://www.youtube.com/watch?v=W9pwtCDxncg](https://www.youtube.com/watch?v=W9pwtCDxncg)
 
 ## Basic Setup - ArcMap
 
